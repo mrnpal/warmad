@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Kontrol - Warung Madura 3D</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="control-page">
+  <div class="ctrl-container">
+    <div class="ctrl-header">
+      <div>
+        <h1 style="color: #ffd600; font-size: 24px;">⚙️ Panel Kontrol Warung Madura 3D</h1>
+        <p style="color: #cbd5e1; font-size: 13px; margin-top: 3px;">
+          Atur koneksi TikFinity, simulasi event TikTok Live, suasana 3D, dan salin link OBS.
+        </p>
+      </div>
+      <div class="btn-group">
+        <a href="/" target="_blank" class="btn btn-yellow">🎮 Buka Game</a>
+        <a href="/?obs=1" target="_blank" class="btn btn-green">📺 Buka Mode OBS</a>
+      </div>
+    </div>
+
+    <div class="ctrl-grid">
+      <!-- TikFinity Bridge Card -->
+      <div class="ctrl-card">
+        <h2>🔌 Koneksi TikFinity Desktop (WebSocket)</h2>
+        <div id="tf-status-text" style="font-size: 13px; margin-bottom: 10px; color: #fde047;">
+          Status: Memuat...
+        </div>
+        <div class="field">
+          <label for="tf-url">URL WebSocket TikFinity</label>
+          <input id="tf-url" type="text" value="ws://127.0.0.1:21213/" />
+        </div>
+        <div class="btn-group">
+          <button class="btn btn-green" id="btn-save-tf">Simpan & Hubungkan</button>
+          <button class="btn" id="btn-disconnect-tf">Putuskan</button>
+        </div>
+
+        <div style="margin-top: 16px;">
+          <label style="font-size: 12px; color: #cbd5e1; font-weight: 600;">Webhook Alternatif (Actions & Events)</label>
+          <div id="webhook-url" class="code-box">http://localhost:3000/api/tikfinity</div>
+        </div>
+        <div style="margin-top: 10px;">
+          <label style="font-size: 12px; color: #cbd5e1; font-weight: 600;">Link Browser Source OBS (Clean)</label>
+          <div id="obs-url" class="code-box">http://localhost:3000/?obs=1</div>
+        </div>
+      </div>
+
+      <!-- Simulator Card -->
+      <div class="ctrl-card">
+        <h2>🧪 Simulator Event TikTok Live</h2>
+        <div class="field">
+          <label for="sim-name">Nama Penonton</label>
+          <input id="sim-name" type="text" placeholder="Contoh: Budi Santoso" />
+        </div>
+        <div class="field">
+          <label for="sim-comment">Isi Komentar (untuk simulasi chat)</label>
+          <input id="sim-comment" type="text" value="Bang beli mie goreng sama kopi sachet!" />
+        </div>
+        <div class="btn-group">
+          <button class="btn" id="sim-chat">💬 Kirim Chat</button>
+          <button class="btn btn-green" id="sim-bensin">⛽ Isi Bensin</button>
+          <button class="btn" id="sim-gas">🟢 Beli Gas</button>
+          <button class="btn" id="sim-like">❤️ +40 Like</button>
+          <button class="btn btn-yellow" id="sim-follow">⭐ Follow</button>
+          <button class="btn" id="sim-share">🛵 Share</button>
+          <button class="btn btn-yellow" id="sim-rush">🔥 Rush 5 Orang</button>
+        </div>
+        <h2 style="margin-top: 16px;">🎁 Simulasi Gift</h2>
+        <div class="btn-group">
+          <button class="btn" data-gift="1" data-name="Rose">🌹 Rose (1)</button>
+          <button class="btn btn-green" data-gift="30" data-name="Doughnut">🍩 Doughnut (30)</button>
+          <button class="btn btn-yellow" data-gift="150" data-name="Hand Heart">💖 Borong (150)</button>
+          <button class="btn btn-pink" data-gift="1000" data-name="Galaxy Sultan">🌌 Sultan (1000)</button>
+        </div>
+      </div>
+
+      <!-- Scene & Stats Card -->
+      <div class="ctrl-card">
+        <h2>🌆 Pengaturan Scene & Data Warung</h2>
+        <div id="stats-summary" style="font-size: 13px; line-height: 1.75; color: #e2e8f0; margin-bottom: 12px;">
+          Memuat statistik...
+        </div>
+        <div class="btn-group">
+          <button class="btn" data-time="night">🌙 Malam</button>
+          <button class="btn" data-time="sunset">🌇 Sore</button>
+          <button class="btn" data-time="day">☀️ Siang</button>
+          <button class="btn" data-time="auto">🔄 Auto</button>
+          <button class="btn btn-pink" id="btn-fireworks">🎆 Kembang Api</button>
+        </div>
+        <div class="btn-group" style="margin-top: 14px;">
+          <button class="btn" id="btn-reset" style="border-color: #ef4444; color: #fecaca;">
+            🗑️ Reset Omzet & Data
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" style="font-size: 13px; color: #86efac; min-height: 20px;"></div>
+  </div>
+
+  <script src="/js/control.js"></script>
+</body>
+</html>

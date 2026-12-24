@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warung Madura 3D - TikFinity Live Game</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/vendor/three/build/three.module.js",
+        "three/addons/": "/vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="scene-container"></div>
+
+  <div id="rush-badge" class="rush-badge">🔥 JAM RAMAI! 2x OMZET (<span id="rush-timer">0</span>d) 🔥</div>
+
+  <div id="alert-banner" class="alert-banner">
+    <div id="alert-tag" class="alert-tag">GIFT SULTAN</div>
+    <div id="alert-title" class="alert-title">Budi Santoso</div>
+    <div id="alert-sub" class="alert-sub">+Rp 300.000</div>
+  </div>
+
+  <div class="hud">
+    <!-- Top Row -->
+    <div class="hud-row">
+      <div class="panel brand-card">
+        <div class="brand-header">
+          <div class="brand-title">🏪 WARUNG MADURA 3D</div>
+          <div id="tikfinity-pill" class="status-pill">
+            <span class="dot"></span>
+            <span id="tikfinity-label">Offline</span>
+          </div>
+        </div>
+
+        <div id="omzet-value" class="omzet-value">Rp 0</div>
+
+        <div class="level-row">
+          <span id="level-name">Lv 1 • Warung Tenda</span>
+          <span id="level-pct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div id="level-fill" class="progress-fill"></div>
+        </div>
+
+        <div class="level-row" style="margin-top: 8px;">
+          <span>❤️ Meteran Ramai</span>
+          <span id="like-meter-text">0 / 100</span>
+        </div>
+        <div class="progress-track">
+          <div id="like-fill" class="progress-fill like-fill"></div>
+        </div>
+
+        <div class="mini-stats">
+          <span>🛒 <b id="stat-sales">0</b></span>
+          <span>❤️ <b id="stat-likes">0</b></span>
+          <span>⭐ <b id="stat-follows">0</b></span>
+          <span>🎁 <b id="stat-gifts">0</b></span>
+        </div>
+      </div>
+
+      <div class="right-stack">
+        <div class="panel">
+          <div class="card-title">
+            <span>👑 Sultan & Langganan</span>
+          </div>
+          <ul id="leaderboard-list" class="leaderboard-list">
+            <li class="leaderboard-item"><span class="lb-name">Belum ada pembeli</span></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <div class="card-title">
+            <span>🧾 Transaksi Live</span>
+          </div>
+          <ul id="feed-list" class="feed-list">
+            <li class="feed-item"><span class="feed-left">Menunggu event TikFinity...</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Row -->
+    <div class="bottom-bar">
+      <div class="panel menu-ticker hide-in-obs">
+        <strong>Cara Main (TikTok Chat):</strong>
+        Ketik <b>mie</b>, <b>kopi</b>, <b>es</b>, <b>bensin</b>, <b>gas</b>, <b>galon</b>, <b>krupuk</b>, <b>rokok</b>, <b>telur</b>, <b>pulsa</b>, <b>gorengan</b>, atau <b>!tanya</b>!
+        Tap-tap like isi <b>Meteran Ramai (2x Omzet)</b>!
+      </div>
+
+      <div class="panel toolbar hide-in-obs">
+        <button class="btn" id="btn-sim-chat" title="Simulasi chat pembeli">💬 Chat</button>
+        <button class="btn btn-green" id="btn-sim-bensin" title="Simulasi motor isi bensin">🛵 Bensin</button>
+        <button class="btn" id="btn-sim-like" title="Simulasi 30 likes">❤️ +30 Like</button>
+        <button class="btn btn-yellow" id="btn-sim-follow" title="Simulasi follower baru">⭐ Follow</button>
+        <button class="btn btn-pink" id="btn-sim-gift" title="Simulasi gift medium">🎁 Gift</button>
+        <button class="btn btn-pink" id="btn-sim-mega" title="Simulasi gift sultan">👑 Sultan</button>
+        <button class="btn" id="btn-time" title="Ganti suasana waktu">🌙 Malam</button>
+        <button class="btn" id="btn-sound" title="Toggle suara">🔊 SFX</button>
+        <a class="btn" href="/control" target="_blank" title="Buka panel kontrol streamer">⚙️ Kontrol</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/audio.js"></script>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

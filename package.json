@@ -1,0 +1,16 @@
+{
+  "name": "warung-madura-3d",
+  "version": "1.0.0",
+  "description": "Game interaktif Warung Madura 3D untuk TikTok Live dengan integrasi TikFinity dan server Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "three": "^0.172.0",
+    "ws": "^8.18.0"
+  }
+}

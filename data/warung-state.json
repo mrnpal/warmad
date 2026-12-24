@@ -1,0 +1,161 @@
+{
+  "omzet": 2105000,
+  "totalSales": 46,
+  "totalLikes": 150,
+  "totalFollows": 2,
+  "totalShares": 1,
+  "totalGifts": 5,
+  "totalCoins": 1211,
+  "viewerCount": 0,
+  "likeMeter": 50,
+  "rushUntil": 1798118220232,
+  "buyers": {
+    "sim-nopal": {
+      "userId": "sim-nopal",
+      "uniqueId": "nopal",
+      "nickname": "nopal",
+      "spent": 2008000,
+      "visits": 8,
+      "coins": 1181,
+      "follower": true
+    },
+    "sim-mascakep": {
+      "userId": "sim-mascakep",
+      "uniqueId": "mascakep",
+      "nickname": "Mas Cakep",
+      "spent": 12000,
+      "visits": 1,
+      "coins": 0,
+      "follower": false
+    },
+    "sim-bangjago": {
+      "userId": "sim-bangjago",
+      "uniqueId": "bangjago",
+      "nickname": "Bang Jago",
+      "spent": 10000,
+      "visits": 1,
+      "coins": 0,
+      "follower": true
+    },
+    "sim-dimaspratama": {
+      "userId": "sim-dimaspratama",
+      "uniqueId": "dimaspratama",
+      "nickname": "Dimas Pratama",
+      "spent": 75000,
+      "visits": 1,
+      "coins": 30,
+      "follower": false
+    }
+  },
+  "menuStats": {
+    "mie": 2,
+    "kopi": 3,
+    "gas": 30,
+    "gorengan": 2,
+    "bensin": 9
+  },
+  "recentEvents": [
+    {
+      "id": "1798125649188-xwkw",
+      "kind": "gift",
+      "nickname": "Dimas Pratama",
+      "text": "🎁 Doughnut x1 (ISI PERTAMINI & GAS)",
+      "detail": "+Rp 75.000",
+      "tier": "medium",
+      "timestamp": 1798125649188
+    },
+    {
+      "id": "1798125645704-xsib",
+      "kind": "follow",
+      "nickname": "Bang Jago",
+      "text": "⭐ Langganan Baru!",
+      "detail": "+Rp 10.000",
+      "timestamp": 1798125645704
+    },
+    {
+      "id": "1798125637562-nwuu",
+      "kind": "order",
+      "nickname": "Mas Cakep",
+      "text": "⛽ Bensin Eceran",
+      "detail": "+Rp 12.000",
+      "timestamp": 1798125637562
+    },
+    {
+      "id": "1798118223682-ba60",
+      "kind": "order",
+      "nickname": "nopal",
+      "text": "🍜 Mie Instan",
+      "detail": "+Rp 4.000",
+      "timestamp": 1798118223682
+    },
+    {
+      "id": "1798118207915-9v5p",
+      "kind": "follow",
+      "nickname": "nopal",
+      "text": "⭐ Langganan Baru!",
+      "detail": "+Rp 20.000",
+      "timestamp": 1798118207915
+    },
+    {
+      "id": "1798118202232-oa1u",
+      "kind": "rush",
+      "nickname": "nopal",
+      "text": "🔥 JAM RAMAI 2x OMZET!",
+      "detail": "18 detik bonus",
+      "timestamp": 1798118202232
+    },
+    {
+      "id": "1798118192665-2m40",
+      "kind": "gift",
+      "nickname": "nopal",
+      "text": "🎁 Doughnut x1 (ISI PERTAMINI & GAS)",
+      "detail": "+Rp 150.000",
+      "tier": "medium",
+      "timestamp": 1798118192665
+    },
+    {
+      "id": "1798118183699-qdvc",
+      "kind": "gift",
+      "nickname": "nopal",
+      "text": "🎁 Galaxy Sultan x1 (PESTA SULTAN 24 JAM)",
+      "detail": "+Rp 1.500.000",
+      "tier": "mega",
+      "timestamp": 1798118183699
+    },
+    {
+      "id": "1798118157252-4ho9",
+      "kind": "share",
+      "nickname": "nopal",
+      "text": "🛵 Sebarin Warung!",
+      "detail": "+Rp 15.000",
+      "timestamp": 1798118157252
+    },
+    {
+      "id": "1798118149634-rozu",
+      "kind": "gift",
+      "nickname": "nopal",
+      "text": "🎁 Hand Heart x1 (BORONG ETALASE)",
+      "detail": "+Rp 300.000",
+      "tier": "large",
+      "timestamp": 1798118149634
+    },
+    {
+      "id": "1798118135968-3bm1",
+      "kind": "gift",
+      "nickname": "nopal",
+      "text": "🎁 Rose x1 (TRAKTIR KOPI)",
+      "detail": "+Rp 15.000",
+      "tier": "small",
+      "timestamp": 1798118135969
+    },
+    {
+      "id": "1798118115994-nik5",
+      "kind": "order",
+      "nickname": "nopal",
+      "text": "🍜 Mie Instan",
+      "detail": "+Rp 4.000",
+      "timestamp": 1798118115994
+    }
+  ],
+  "createdAt": 1798117974407
+}
